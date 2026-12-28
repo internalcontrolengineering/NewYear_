@@ -30,13 +30,13 @@
                       opacity:.98;max-width:min(90vw,920px);order:2;margin-top:.2em}
   body.done h1{font-size:clamp(46px,11.5vw,148px);margin:0;order:1;animation:pulse 2.4s ease-in-out infinite}
   @keyframes pulse{50%{transform:scale(1.04);filter:drop-shadow(0 0 42px rgba(255,210,120,.82))}}
-  #preview2027{position:fixed;right:max(14px,env(safe-area-inset-right));bottom:max(14px,env(safe-area-inset-bottom));
+  #previewnewyear{position:fixed;right:max(14px,env(safe-area-inset-right));bottom:max(14px,env(safe-area-inset-bottom));
                z-index:10;padding:6px 11px;border-radius:999px;border:1px solid rgba(243,217,160,.28);
                background:rgba(10,16,36,.55);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
                color:rgba(243,217,160,.82);font:400 11px/1 'Cinzel',serif;letter-spacing:.12em;
                cursor:pointer;transition:opacity .25s,background .25s,border-color .25s;opacity:.72}
-  #preview2027:hover{opacity:1;background:rgba(243,217,160,.14);border-color:rgba(243,217,160,.55)}
-  #preview2027:active{transform:scale(.96)}
+  #previewnewyear:hover{opacity:1;background:rgba(243,217,160,.14);border-color:rgba(243,217,160,.55)}
+  #previewnewyear:active{transform:scale(.96)}
 </style>
 </head>
 <body>
@@ -52,13 +52,13 @@
     <div class="box"><div class="num" id="s">00</div><div class="lbl">Seg</div></div>
   </div>
 </div>
-<button id="preview2027" type="button" title="Simular llegada a 2027">Ver 2027</button>
+<button id="previewnewyear" type="button" title="Simular llegada al Año Nuevo">Ver Año Nuevo</button>
 
 <script>
 (()=>{
 const bg=document.getElementById('bg'),fx=document.getElementById('fx');
 const bctx=bg.getContext('2d'),ctx=fx.getContext('2d');
-const previewBtn=document.getElementById('preview2027');
+const previewBtn=document.getElementById('previewnewyear');
 let W,H,DPR,HOR,F;
 const D=950;
 let yaw=0,yawT=0,mouseX=0;
